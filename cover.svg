@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="Segoe UI, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0f1e"/>
+      <stop offset="100%" style="stop-color:#1a1f3a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#22c55e"/>
+      <stop offset="100%" style="stop-color:#14b8a6"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+
+  <!-- Decorative lines -->
+  <line x1="150" y1="500" x2="550" y2="300" stroke="#1e3a5f" stroke-width="1" opacity="0.4"/>
+  <line x1="250" y1="540" x2="650" y2="340" stroke="#1e3a5f" stroke-width="1" opacity="0.3"/>
+  <line x1="750" y1="160" x2="1150" y2="360" stroke="#1e3a5f" stroke-width="1" opacity="0.3"/>
+
+  <!-- Client terminal window (large, center-left) -->
+  <g transform="translate(320, 120)">
+    <rect x="0" y="0" width="460" height="300" rx="12" fill="#0f1729" stroke="url(#accent)" stroke-width="2" filter="url(#glow)"/>
+    <rect x="0" y="0" width="460" height="36" rx="12" fill="#1a2537"/>
+    <rect x="0" y="24" width="460" height="12" fill="#1a2537"/>
+    <circle cx="22" cy="18" r="6" fill="#ef4444"/>
+    <circle cx="42" cy="18" r="6" fill="#f59e0b"/>
+    <circle cx="62" cy="18" r="6" fill="#22c55e"/>
+
+    <text x="24" y="75" fill="#22c55e" font-family="Consolas, monospace" font-size="15">$ DocMcpClient --server http://192.168.1.100:8814</text>
+    <text x="24" y="105" fill="#5eead4" font-family="Consolas, monospace" font-size="15">✅ 已连接服务器: doc-mcp-server v2.0.0</text>
+    <text x="24" y="135" fill="#64748b" font-family="Consolas, monospace" font-size="14">doc&gt; ls</text>
+    <text x="24" y="160" fill="#94a3b8" font-family="Consolas, monospace" font-size="14">你有权访问 3 个文档：</text>
+    <text x="24" y="185" fill="#94a3b8" font-family="Consolas, monospace" font-size="14">  [public] 公司简介</text>
+    <text x="24" y="210" fill="#94a3b8" font-family="Consolas, monospace" font-size="14">  [engineering] API 设计规范</text>
+    <text x="24" y="235" fill="#64748b" font-family="Consolas, monospace" font-size="14">doc&gt; search 预算</text>
+    <text x="24" y="260" fill="#fbbf24" font-family="Consolas, monospace" font-size="14">⛔ 无权访问文档 budget_2026.txt</text>
+    <rect x="24" y="272" width="10" height="16" fill="#22c55e" opacity="0.8"/>
+  </g>
+
+  <!-- Server (smaller, right) -->
+  <g transform="translate(880, 180)">
+    <rect x="0" y="0" width="180" height="50" rx="8" fill="#0f1729" stroke="#3b82f6" stroke-width="2"/>
+    <rect x="0" y="60" width="180" height="50" rx="8" fill="#0f1729" stroke="#3b82f6" stroke-width="2"/>
+    <rect x="0" y="120" width="180" height="50" rx="8" fill="#0f1729" stroke="#3b82f6" stroke-width="2"/>
+    <circle cx="22" cy="25" r="5" fill="#22c55e"/>
+    <circle cx="22" cy="85" r="5" fill="#22c55e"/>
+    <circle cx="22" cy="145" r="5" fill="#f59e0b"/>
+  </g>
+
+  <!-- Connection -->
+  <line x1="780" y1="270" x2="880" y2="270" stroke="#22c55e" stroke-width="2" opacity="0.5" stroke-dasharray="8,5"/>
+  <g transform="translate(825, 255) scale(0.9)">
+    <rect x="-8" y="-5" width="16" height="12" rx="2" fill="#fbbf24"/>
+    <path d="M -5,-5 v-5 a5,5 0 0 1 10,0 v5" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  </g>
+
+  <!-- Title -->
+  <text x="640" y="500" text-anchor="middle" fill="#f1f5f9" font-size="50" font-weight="bold" letter-spacing="2">Doc-MCP Client</text>
+  <text x="640" y="548" text-anchor="middle" fill="#94a3b8" font-size="22" letter-spacing="1">轻量文档查询客户端 · 安全连接 · 零依赖</text>
+
+  <rect x="0" y="630" width="1280" height="10" fill="url(#accent)" opacity="0.7"/>
+</svg>
